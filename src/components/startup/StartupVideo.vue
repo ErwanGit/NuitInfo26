@@ -12,6 +12,10 @@ const emit = defineEmits(['videoFinished'])
 const onVideoEnded = () => {
   emit('videoFinished')
 }
+
+window.addEventListener('keydown', (event) => {
+  if (event.key === 's') emit('videoFinished')
+})
 </script>
 
 <style scoped>
