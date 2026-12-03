@@ -26,7 +26,6 @@ window.addEventListener('keydown', (event) => {
   height: 100vh;
   overflow: hidden;
   background: #000;
-  z-index: 9999;
 }
 
 .fullscreen-video {
