@@ -1,7 +1,7 @@
 <template>
   <div class="video-wrapper">
     <video ref="videoPlayer" autoplay playsinline class="fullscreen-video" @ended="onVideoEnded">
-      <source src="../../assets/StartupVideo.mkv" />
+      <source src="../../assets/StartupVideo.mp4" />
     </video>
   </div>
 </template>
